@@ -2,13 +2,14 @@
 
 > 收藏我觉得真正好用的开源项目、工具与素材。每一个都写清楚：**是什么、好在哪里、适合什么场景、原地址在哪**。
 
-[![项目数量](https://img.shields.io/badge/项目数量-1-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![项目数量](https://img.shields.io/badge/项目数量-2-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## 索引
 
 | # | 分类 | 项目 | 一句话介绍 | 地址 |
 |---|------|------|------------|------|
 | 01 | 动效 · AI 创作 | **mg-styles-15**（15 Motion Design Styles） | 15 种 MG 动效风格，每种一支 10 秒成片，全部由 Claude Opus 5.5 写代码完成，附完整提示词和源码 | [GitHub](https://github.com/Vincentwei1021/mg-styles-15) · [在线观看](https://vincentwei1021.github.io/mg-styles-15/) |
+| 02 | 提示词 · UI 重建 | **截图重建UI提示词** | 用三张截图 1:1 精确还原界面，并生成一段像有人实时操作该界面的动画 | [详情](projects/ui-rebuild-from-screenshots.md) |
 
 ## 项目列表
 
@@ -34,10 +35,22 @@
 
 👉 详细笔记：[projects/mg-styles-15.md](projects/mg-styles-15.md)
 
+### 02 · 截图重建UI提示词 — 看截图 1:1 还原界面，并生成实时操作动画
+
+**地址**：提示词类条目，无外链 · **详情**：[projects/ui-rebuild-from-screenshots.md](projects/ui-rebuild-from-screenshots.md)
+
+一条给 AI 的提示词：发三张截图（第一张是整个视频的脚本，第二、三张展示脚本中对应段落所描述的效果），让 AI 1:1 精确还原界面——界面的右半部分是一块自由画布——并根据脚本制作一段动画，模拟其中涉及的操作过程，让它看起来就像有人正在实时操作这个界面一样。
+
+**使用提示词**（连同三张截图一起发给 AI）：
+
+```text
+我发的第一张图是整个视频的脚本。目前我还没有收到音频文件。第二张和第三张图展示的是脚本中对应段落所描述的效果。我希望你能 1:1 精确还原这个界面。界面的右半部分是一块自由画布。请根据脚本制作一段动画，模拟其中涉及的操作过程，让它看起来就像有人正在实时操作这个界面一样。
+```
+
 ## 收录标准
 
 - 我自己看过 / 用过，确实觉得好用
-- 有公开可访问的地址，信息经过核对
+- 有公开可访问的地址，或本身是一份可直接复用的提示词
 - 记录的内容对「以后的我」有用：能复用、能少踩坑
 
 ## 如何新增一个项目
@@ -49,9 +62,10 @@
 ## 目录结构
 
 ```
-├── README.md                 # 总索引与快速导览
-├── LICENSE                   # MIT
+├── README.md                            # 总索引与快速导览
+├── LICENSE                              # MIT
 └── projects/
-    ├── _TEMPLATE.md          # 新项目笔记模板
-    └── mg-styles-15.md       # 项目详细笔记
+    ├── _TEMPLATE.md                     # 新项目笔记模板
+    ├── mg-styles-15.md                  # 01 · mg-styles-15 详细笔记
+    └── ui-rebuild-from-screenshots.md   # 02 · 截图重建UI提示词
 ```
