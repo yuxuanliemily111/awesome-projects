@@ -23,6 +23,15 @@
 - **画面和声音都是代码**：SVG / Canvas / WebGL / Three.js（3D 那支用 Blender）逐帧绘制，`audio.py` 合成配乐与音效，没有用图像或视频生成模型。
 - **拿来就用**：把 `prompts/` 里对应风格的提示词整段发给能写代码的 AI（如 Claude Code），只改 `Creative seed`（故事 / 品牌 / 文案 / 配色）或 `Output`（竖屏、时长），保留 `Signature features` 即可。
 
+**使用提示词**（复制后，把文案接在最后一行冒号后面）：
+
+```text
+阅读我提供的GitHub项目：https://github.com/Vincentwei1021/mg-styles-15
+根据我的文案，从这个项目中选择最合适的动效风格，参考它的设计思路和代码实现方式，制作一段配套的动效视频。
+务必确保所有内容和信息准确。如果缺少必要的参考资料，请自行联网查找和核实。
+我的文案是：
+```
+
 👉 详细笔记：[projects/mg-styles-15.md](projects/mg-styles-15.md)
 
 ## 收录标准
