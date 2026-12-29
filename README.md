@@ -2,7 +2,7 @@
 
 > 收藏我觉得真正好用的开源项目、工具与素材。每一个都写清楚：**是什么、好在哪里、适合什么场景、原地址在哪**。
 
-[![项目数量](https://img.shields.io/badge/项目数量-6-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![项目数量](https://img.shields.io/badge/项目数量-7-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## 索引
 
@@ -14,6 +14,7 @@
 | 04 | 提示词 · 配乐 | **配乐提示词** | 口播视频开场音乐提示词：火力全开 → 突然跌落 → 迅速拉升，危机四伏，主旋律律动偏 Funk | [详情](projects/music-prompt.md) |
 | 05 | 写作 · AI Skill | **写作skill**（khazix-skills） | 数字生命卡兹克开源的 7 个 AI Skills 合集，含用他口吻写公众号长文的 khazix-writer，支持 Claude Code、Codex 等 40+ Agent | [GitHub](https://github.com/KKKKhazix/khazix-skills) |
 | 06 | 提示词 · 3D 网页 | **生成3D html提示词** | 一句话生成单文件 Three.js 可自由浏览的 3D 场景：纯代码建模贴图、鼠标旋转缩放、有氛围光照雾气、加载进度、组件化 | [详情](projects/threejs-scene-prompt.md) |
+| 07 | 提示词 · 视觉评审 | **模型审片prompt** | 让子 Agent 只看截图、不看代码，以挑剔美术指导的视角按严重程度列画面问题，改到只剩小问题为止 | [详情](projects/visual-review-prompt.md) |
 
 ## 项目列表
 
@@ -100,6 +101,18 @@
 备注：当然，你觉得纯代码做出来的模型不够精细，特别是人、动物这种曲线多的东西，也可以用Blender、Tripo先把模型做好，再让AI放进网页里。
 ```
 
+### 07 · 模型审片prompt — 只看截图、不看代码的「挑剔美术指导」审片循环
+
+**地址**：提示词类条目，无外链 · **详情**：[projects/visual-review-prompt.md](projects/visual-review-prompt.md)
+
+一条给 AI 的审片流程提示词：每改完一版，用浏览器打开它，从几个固定角度各截一张图；再开一个子 Agent，只给它看截图、不给它看代码，让它以挑剔美术指导的角度按严重程度列出画面问题；按意见修改，一直改到只剩小问题为止。
+
+**使用提示词**（改完一版后整段发给 AI）：
+
+```text
+每改完一版，用浏览器打开它，从几个固定的角度各截一张图。再开一个子Agent，只给它看截图，不给它看代码，让它以一个挑剔的美术指导的角度，按严重程度列出画面问题。你按它的意见改，一直改到它只剩小问题为止。
+```
+
 ## 收录标准
 
 - 我自己看过 / 用过，确实觉得好用
@@ -124,5 +137,6 @@
     ├── code-animation-video-prompt.md   # 03 · 代码动画和视频生成结合提示词
     ├── music-prompt.md                  # 04 · 配乐提示词
     ├── khazix-skills.md                 # 05 · 写作skill（khazix-skills）
-    └── threejs-scene-prompt.md          # 06 · 生成3D html提示词
+    ├── threejs-scene-prompt.md          # 06 · 生成3D html提示词
+    └── visual-review-prompt.md          # 07 · 模型审片prompt
 ```
