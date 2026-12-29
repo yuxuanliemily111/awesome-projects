@@ -2,7 +2,7 @@
 
 > 收藏我觉得真正好用的开源项目、工具与素材。每一个都写清楚：**是什么、好在哪里、适合什么场景、原地址在哪**。
 
-[![项目数量](https://img.shields.io/badge/项目数量-5-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![项目数量](https://img.shields.io/badge/项目数量-6-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## 索引
 
@@ -13,6 +13,7 @@
 | 03 | 提示词 · 代码动画 × AI 素材 | **代码动画和视频生成结合提示词** | 让 AI 主导创意，把代码动画与 AI 生成素材结合做短动画：三个分屏木偶戏小角色 + 打破第四面墙的巨人男孩 | [详情](projects/code-animation-video-prompt.md) |
 | 04 | 提示词 · 配乐 | **配乐提示词** | 口播视频开场音乐提示词：火力全开 → 突然跌落 → 迅速拉升，危机四伏，主旋律律动偏 Funk | [详情](projects/music-prompt.md) |
 | 05 | 写作 · AI Skill | **写作skill**（khazix-skills） | 数字生命卡兹克开源的 7 个 AI Skills 合集，含用他口吻写公众号长文的 khazix-writer，支持 Claude Code、Codex 等 40+ Agent | [GitHub](https://github.com/KKKKhazix/khazix-skills) |
+| 06 | 提示词 · 3D 网页 | **生成3D html提示词** | 一句话生成单文件 Three.js 可自由浏览的 3D 场景：纯代码建模贴图、鼠标旋转缩放、有氛围光照雾气、加载进度、组件化 | [详情](projects/threejs-scene-prompt.md) |
 
 ## 项目列表
 
@@ -86,6 +87,18 @@
 
 👉 详细笔记：[projects/khazix-skills.md](projects/khazix-skills.md)
 
+### 06 · 生成3D html提示词 — 一句话生成单文件 Three.js 3D 场景
+
+**地址**：提示词类条目，无外链 · **详情**：[projects/threejs-scene-prompt.md](projects/threejs-scene-prompt.md)
+
+一条让 AI 生成单文件 HTML 网页的提示词：用 Three.js 实现一个可以自由浏览的 3D 场景，画面内容自己填（比如重庆洪崖洞夜景）；要求所有模型和贴图都用代码生成、不引用外部图片和模型，支持鼠标拖动旋转视角和滚轮缩放，有光照、雾气和色调营造氛围，普通笔记本也流畅并带加载进度，主要物体做成独立组件方便单独修改。
+
+**使用提示词**（把【】里的画面换成自己想要的场景后发给 AI）：
+
+```text
+帮我做一个单文件的HTML网页，用Three.js实现一个可以自由浏览的3D场景。场景是：【你想要的画面，越具体越好。比如：重庆洪崖洞的夜景，层层叠叠的吊脚楼亮着暖黄色的灯，前面是嘉陵江，江上有游船，旁边是千厮门大桥，远处是城市的楼群】要求：1.所有模型和贴图都用代码生成，不要引用任何外部的图片和模型文件。2.支持鼠标拖动旋转视角、滚轮缩放。3.画面要有氛围感，重点处理光照、雾气和色调。4.在普通的笔记本上也要流畅，加载的时候显示进度。5.主要物体，都做成独立的组件，方便我后面单独修改。
+```
+
 ## 收录标准
 
 - 我自己看过 / 用过，确实觉得好用
@@ -109,5 +122,6 @@
     ├── ui-rebuild-from-screenshots.md   # 02 · 截图重建UI提示词
     ├── code-animation-video-prompt.md   # 03 · 代码动画和视频生成结合提示词
     ├── music-prompt.md                  # 04 · 配乐提示词
-    └── khazix-skills.md                 # 05 · 写作skill（khazix-skills）
+    ├── khazix-skills.md                 # 05 · 写作skill（khazix-skills）
+    └── threejs-scene-prompt.md          # 06 · 生成3D html提示词
 ```
