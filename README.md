@@ -2,7 +2,7 @@
 
 > 收藏我觉得真正好用的开源项目、工具与素材。每一个都写清楚：**是什么、好在哪里、适合什么场景、原地址在哪**。
 
-[![项目数量](https://img.shields.io/badge/项目数量-4-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![项目数量](https://img.shields.io/badge/项目数量-5-blue)](#索引) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## 索引
 
@@ -12,6 +12,7 @@
 | 02 | 提示词 · UI 重建 | **截图重建UI提示词** | 用三张截图 1:1 精确还原界面，并生成一段像有人实时操作该界面的动画 | [详情](projects/ui-rebuild-from-screenshots.md) |
 | 03 | 提示词 · 代码动画 × AI 素材 | **代码动画和视频生成结合提示词** | 让 AI 主导创意，把代码动画与 AI 生成素材结合做短动画：三个分屏木偶戏小角色 + 打破第四面墙的巨人男孩 | [详情](projects/code-animation-video-prompt.md) |
 | 04 | 提示词 · 配乐 | **配乐提示词** | 口播视频开场音乐提示词：火力全开 → 突然跌落 → 迅速拉升，危机四伏，主旋律律动偏 Funk | [详情](projects/music-prompt.md) |
+| 05 | 写作 · AI Skill | **写作skill**（khazix-skills） | 数字生命卡兹克开源的 7 个 AI Skills 合集，含用他口吻写公众号长文的 khazix-writer，支持 Claude Code、Codex 等 40+ Agent | [GitHub](https://github.com/KKKKhazix/khazix-skills) |
 
 ## 项目列表
 
@@ -73,6 +74,18 @@
 我正在制作一条口播视频，希望开场音乐极具戏剧性和紧张感，充满突然的大起大落。我希望音乐一上来就火力全开，然后突然跌落，紧接着又迅速拉升。要营造出一种危机四伏、一波未平一波又起的感觉。主旋律的律动方面，我希望更偏向 Funk（放克）风格，因为我个人非常喜欢这种音乐。
 ```
 
+### 05 · 写作skill（khazix-skills）— 卡兹克开源的 AI Skills 合集，含「卡兹克写作」
+
+**地址**：[GitHub](https://github.com/KKKKhazix/khazix-skills) · **作者**：数字生命卡兹克（[@KKKKhazix](https://github.com/KKKKhazix)） · **许可**：MIT
+
+数字生命卡兹克开源的 AI Skills 合集，共 7 个 Skill，遵循 Agent Skills 开放标准，Claude Code、Codex、Cursor 等 40+ 支持该标准的 Agent 都能装：**khazix-writer**（卡兹克写作，用他的口吻和节奏写公众号长文）、agent-cast（多模型协作）、leader（领导）、storage-analyzer（清理垃圾）、aihot（AI HOT 资讯查询）、neat-freak（洁癖）、hv-analysis（横纵分析法）。
+
+- **写作重点**：khazix-writer 内置完整的写作风格规则、四层自检体系和风格示例库；有立场——拒绝「赋能、抓手、闭环」这类词，也不替你编造经历。
+- **安装**：对 Agent 说「帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name>」，或用插件方式一次装齐 7 个（`/plugin marketplace add KKKKhazix/khazix-skills`）。
+- **触发**：「帮我写篇文章」「把这个素材写成长文」「按我的风格写一下」「帮我续写」。
+
+👉 详细笔记：[projects/khazix-skills.md](projects/khazix-skills.md)
+
 ## 收录标准
 
 - 我自己看过 / 用过，确实觉得好用
@@ -95,5 +108,6 @@
     ├── mg-styles-15.md                  # 01 · mg-styles-15 详细笔记
     ├── ui-rebuild-from-screenshots.md   # 02 · 截图重建UI提示词
     ├── code-animation-video-prompt.md   # 03 · 代码动画和视频生成结合提示词
-    └── music-prompt.md                  # 04 · 配乐提示词
+    ├── music-prompt.md                  # 04 · 配乐提示词
+    └── khazix-skills.md                 # 05 · 写作skill（khazix-skills）
 ```
